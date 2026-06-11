@@ -1,0 +1,5 @@
+CHAVES?
+CHAVES/
+*.json
+.env
+venv/
